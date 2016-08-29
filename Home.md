@@ -1,1 +1,1 @@
-Welcome to the Rendestops (beta) wiki!
+Welcome to the Hypebus (beta) wiki!
