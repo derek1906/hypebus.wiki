@@ -1,4 +1,3 @@
-##Bus
 Inherits `Observable`.
 
 | Property    | Type              | Description
