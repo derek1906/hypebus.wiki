@@ -10,4 +10,4 @@ Inherits `Observable`. Describes a bus.
 | destination | `Stop`            | The destination stop for a bus on a route.
 
 ##Methods
-None
+Refer to `Observable`.
