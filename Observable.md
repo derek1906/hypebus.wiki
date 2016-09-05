@@ -1,5 +1,9 @@
 Abstract class that allows the object to be "observable": Updates content and trigger a callback in an interval with a given delay.
 
+| Property    | Type              | Description
+| ----------- | ----------------- | ---------------
+| id          | string            | Observable id
+
 ##Methods
 ###`.clearObserve()`
 Clear list of observers.
