@@ -1,5 +1,6 @@
 Inherits `Observable`. Describes a bus.
 
+##Properties
 | Property    | Type              | Description
 | ----------- | ----------------- | ---------------
 | id          | string            | Bus id
@@ -7,3 +8,6 @@ Inherits `Observable`. Describes a bus.
 | location    | `LocationLiteral` | Lasted updated location for a bus.
 | origin      | `Stop`            | The origin stop for a bus on a route.
 | destination | `Stop`            | The destination stop for a bus on a route.
+
+##Methods
+None
