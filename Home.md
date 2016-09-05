@@ -13,17 +13,3 @@ An adapter is an Angular service that has the following interface. All methods a
 | `getNearbyStops`        | array of `StopId`           | Returns a list of stop id's of stops near a location
 | `getUpcomingDepartures` | array of `DepartureLiteral` | Returns a list of upcoming departures of a stop
 | `searchStops`           | array of `StopId`           | Returns a list of stop id's that best match an input string
-
-
-##Definitions
-
-###Bus
-Inherits `Observable`.
-
-| Property    | Type              | Description
-| ----------- | ----------------- | ---------------
-| id          | string            | Bus id
-| headsign    | string            | Bus description. Usually the text on a bus headsign.
-| location    | `LocationLiteral` | Lasted updated location for a bus.
-| origin      | `Stop`            | The origin stop for a bus on a route.
-| destination | `Stop`            | The destination stop for a bus on a route.
