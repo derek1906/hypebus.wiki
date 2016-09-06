@@ -1,0 +1,1 @@
+A literal representation of a [[StopsSet]]. A `StopsSetLiteral` is an array in which all elements are [[StopLiterals|StopLiteral]].
