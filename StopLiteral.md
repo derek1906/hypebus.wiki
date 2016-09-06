@@ -1,4 +1,4 @@
-Describes a stop.
+A literal representation of a `Stop`.
 
 ##Properties
 | Property    | Type              | Description
