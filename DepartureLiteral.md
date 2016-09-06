@@ -7,8 +7,8 @@ A literal representation of `Departure`.
 | bus             | [[BusLiteral]]  | Bus that will be departing
 | expectedMinutes | Number          | Expected remaining time in minutes
 | expectedTime    | string          | Expected departure time in ISO 8601
-| origin          | [[StopLiteral]] | The origin stop for the departure.
-| destination     | [[StopLiteral]] | The destination stop for the departure.
+| origin          | [[StopId]]      | The origin stop id for the departure.
+| destination     | [[StopId]]      | The destination stop id for the departure.
 | routeId         | String          | The route id for the departure
 
 ##Methods
