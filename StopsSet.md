@@ -17,7 +17,7 @@ Generate a list of all directly contained stops within the set.
 
 Returns: Array of [[Stop]]
 
-##`.getRecursiveList()`
+###`.getRecursiveList()`
 Generate a list of all contained stops within the set.
 
 Returns: Array of [[Stop]]
