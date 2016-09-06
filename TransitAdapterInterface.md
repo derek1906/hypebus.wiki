@@ -21,6 +21,11 @@ Get an array of stops that are near the location.
 
 Returns: _`Promise`_ An array of [[StopId]].
 
+###`.getUpcomingDepartures(StopId stopId)`
+Get an array of upcoming departures of the stop with id `stopId`.
+
+Returns: _`Promise`_ An array of [[DepartureLiteral]].
+
 ###`.searchStops(String input)`
 Get an array of stops that best match the input string. This method should be quick and lightweight as it may be used for autocompletion purposes.
 
