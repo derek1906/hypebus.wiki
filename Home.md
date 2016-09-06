@@ -6,4 +6,4 @@ Hypebus allows developers to add other adapters for different APIs other than us
 An adapter is an Angular service that implements [[TransitAdapterInterface]]. All data retrievals within the app with be through [[Transit]], which will then invoke certain [[TransitAdapterInterface]] methods from the adapter.
 
 ##Basic workflow
-![Workflow](https://github.com/derek1906/hypebus/blob/master/workflow.svg)
+![Workflow](https://rawgit.com/derek1906/hypebus/master/workflow.svg)
