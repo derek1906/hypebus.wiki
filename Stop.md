@@ -22,4 +22,4 @@ Returns: _`Promise`_ An array of `Departure`.
 ###`Stop.toStop(Object obj)`
 Transform a potential `StopLiteral` to a `Stop`.
 
-Returns: `Stop` if `obj` is not "falsy" and is a `StopLiteral`.
+Returns: `null` if `obj` is "falsy", and `Stop` if `obj` is a `StopLiteral`. Undefined behavior if `obj` is none of those.
