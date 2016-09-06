@@ -12,7 +12,7 @@ Describes a stop.
 
 ##Methods
 
-###`.getUpcomingDepartures()
+###`.getUpcomingDepartures()`
 Get a list of upcoming departures for a given stop.
 
 Returns: `Promise` An array of `Departure`.
