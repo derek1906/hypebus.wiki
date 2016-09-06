@@ -3,7 +3,7 @@ A container for multiple stops.
 ##Properties
 | Property    | Type              | Description
 | ----------- | ----------------- | ---------------
-| stops       | keyValuePairs     | Stops that are contained inside this set.
+| stops       | keyValuePairs     | [[Stops|Stop]] that are contained inside this set.
 
 ##Methods
 
