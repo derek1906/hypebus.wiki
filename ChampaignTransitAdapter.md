@@ -1,0 +1,1 @@
+**ChampaignTransitAdapter** is a service that implements the [[TransitAdapterInterface]]. It provides access to the [CUMTD API](https://developer.cumtd.com/).
