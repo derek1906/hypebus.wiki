@@ -8,7 +8,7 @@ A literal representation of a `Stop`.
 | name        | `string`          | Stop name
 | fullname    | `string`          | Full stop name
 | location    | `LocationLiteral` | Location of the stop
-| substops    | `StopsSet`        | A list of substops inside a stop
+| substops    | `StopsSetLiteral` | A list of substops inside a stop
 
 ##Methods
 N/A
