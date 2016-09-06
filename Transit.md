@@ -28,6 +28,11 @@ Get an array of stops that are near the user. Requires Geolocation API.
 
 Returns: _`Promise`_ An array of [[StopId]].
 
+###`.getStop(String stopId, Boolean allMatches)`
+Shortcut for getting all stops then picking the matched stop from the [[StopsSet]]. If stop with `stopId` cannot be found then the returned promise rejects.
+
+Returns: _`Promise`_ If `allMatches` is true then it will recursively search through the set and returns an array, otherwise it returns a [[Stop]].
+
 ###`.searchStops(String input)`
 Get an array of stops that match the input string.
 
