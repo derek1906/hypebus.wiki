@@ -4,9 +4,9 @@ Describe a departure event in the future.
 | Property        | Type         | Description
 | --------------- | ------------ | ---------------
 | attributes      | keyValuePair | Describes special attributes for the stop
-| bus             | `Bus`        | Bus that will be departing
+| bus             | [[Bus]]      | Bus that will be departing
 | expectedMinutes | Number       | Expected remaining time in minutes
-| expectedTime    | string       | Expected departure time in ISO 8601
+| expectedTime    | String       | Expected departure time in ISO 8601
 
 ##Methods
 None
