@@ -7,3 +7,6 @@ An adapter is an Angular service that implements [[TransitAdapterInterface]]. Al
 
 ##Basic workflow
 ![Workflow](https://rawgit.com/derek1906/hypebus/master/workflow.svg)
+
+##Promises
+Angular Promises are used in the majority of the code. To avoid issues, use [Angular's `$q`](https://docs.angularjs.org/api/ng/service/$q) instead of ES6 Promises or any other then-able objects.
