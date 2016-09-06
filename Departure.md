@@ -9,4 +9,4 @@ Describe a departure event in the future.
 | expectedTime    | string       | Expected departure time in ISO 8601
 
 ##Methods
-N/A
+None
