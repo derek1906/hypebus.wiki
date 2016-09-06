@@ -1,1 +1,1 @@
-**ChampaignTransitAdapter** is a service that implements the [[TransitAdapterInterface]]. It provides access to the [CUMTD API](https://developer.cumtd.com/).
+**ChampaignTransitAdapter** is a [service](https://code.angularjs.org/1.5.0/docs/guide/services) that implements the [[TransitAdapterInterface]]. It provides access to the [CUMTD API](https://developer.cumtd.com/).
