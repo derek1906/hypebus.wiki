@@ -15,4 +15,4 @@ Describes a stop.
 ###`.getUpcomingDepartures()`
 Get a list of upcoming departures for a given stop.
 
-Returns: `_Promise_` An array of `Departure`.
+Returns: _`Promise`_ An array of `Departure`.
