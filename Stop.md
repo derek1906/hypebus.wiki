@@ -16,3 +16,10 @@ Describes a stop.
 Get a list of upcoming departures for a given stop.
 
 Returns: _`Promise`_ An array of `Departure`.
+
+##Static methods
+
+###`Stop.toStop(Object obj)`
+Transform a potential `StopLiteral` to a `Stop`.
+
+Returns: `Stop` if `obj` is not "falsy" and is a `StopLiteral`.
