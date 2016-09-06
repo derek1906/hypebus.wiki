@@ -1,6 +1,6 @@
 > Beware! Work in progress.
 
-Hypebus allows developers to add other adapters for different APIs other than using the default CUMTD API. This documentation attempts to describe the standard interfaces that will be used.
+Hypebus allows developers to add other adapters for different APIs other than using the default CUMTD API. This documentation aims to describe the standard interfaces that will be used in the `Transit` service.
 
 ##Adapter
 An adapter is an Angular service that has the following interface. All methods are expected to return an Angular promise `$q.promise`.
