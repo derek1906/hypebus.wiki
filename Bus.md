@@ -1,4 +1,4 @@
-Inherits `Observable`. Describes a bus.
+Inherits [[Observable]]. Describes a bus.
 
 ##Properties
 | Property    | Type                | Description
