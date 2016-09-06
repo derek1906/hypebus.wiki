@@ -6,3 +6,5 @@ A string representing an ID for a stop.
 ```
 stop_id:substop_id:subsubstop_id:...
 ```
+
+A stop can contains substops, in which its substops can also contains other substops.
