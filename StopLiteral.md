@@ -1,4 +1,4 @@
-A literal representation of a `Stop`.
+A literal representation of a [[Stop]].
 
 ##Properties
 | Property    | Type                | Description
