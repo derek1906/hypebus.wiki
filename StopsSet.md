@@ -13,6 +13,11 @@ Add a stop to the set.
 Returns: none
 
 ###`.getList()`
+Generate a list of all directly contained stops within the set.
+
+Returns: Array of [[Stop]]
+
+##`.getRecursiveList()`
 Generate a list of all contained stops within the set.
 
 Returns: Array of [[Stop]]
