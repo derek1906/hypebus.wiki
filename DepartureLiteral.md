@@ -1,0 +1,12 @@
+A literal representation of `Departure`.
+
+##Properties
+| Property        | Type         | Description
+| --------------- | ------------ | ---------------
+| attributes      | keyValuePair | Describes special attributes for the stop
+| bus             | `BusLiteral` | Bus that will be departing
+| expectedMinutes | Number       | Expected remaining time in minutes
+| expectedTime    | string       | Expected departure time in ISO 8601
+
+##Methods
+N/A
