@@ -11,10 +11,10 @@ Gets information of a bus with `busId` as `id`.
 
 Returns: _`Promise`_ A [[BusLiteral]]. The promise should reject if a bus with such id cannot be found.
 
-###`.getDefaultMapSettings()`
-Get default map settings.
+###`.getConfig()`
+Get adapter configurations.
 
-Returns: [[MapSettingsLiteral]]
+Returns: [[TransitAdapterConfigLiteral]]
 
 ###`.getStopsByLocation(Location location)`
 Get an array of stops that are near the location.
