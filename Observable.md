@@ -15,12 +15,12 @@ Clear list of observers.
 
 Returns: `none`
 
-###`.observe(Function fn, Number ms)`
-Observe the the object every `ms` milliseconds.
+###`.observe(Function fn)`
+Observe the the object. `fn` will be invoked when the object has been updated with the returned value from `.update` passed in the first parameter.
 
 Returns: `none`
 
 ###`.update()`
 Updates the object.
 
-Returns: `none`
+Returns: _`Promise`_ Always reject.
