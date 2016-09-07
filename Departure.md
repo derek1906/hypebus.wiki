@@ -3,6 +3,7 @@ Describe a departure event in the future.
 ##Properties
 | Property        | Type          | Description
 | --------------- | ------------- | ---------------
+| stopId          | [[StopId]]    | Stop that this departure is for
 | attributes      | keyValuePairs | Describes special attributes for the stop
 | bus             | [[Bus]]       | Bus that will be departing
 | expectedMinutes | Number        | Expected remaining time in minutes
