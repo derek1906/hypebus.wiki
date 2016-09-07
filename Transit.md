@@ -21,7 +21,7 @@ Returns: _`Promise`_ A [[Bus]]. The promise will reject if a bus with such id ca
 ###`.getConfig()`
 Get adapter configurations including default map settings and data provider information.
 
-Returns: [[MapSettingsLiteral]]
+Returns: [[TransitAdapterConfigLiteral]]
 
 ###`.getNearbyStops()`
 Get an array of stops that are near the user. Requires Geolocation API.
