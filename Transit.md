@@ -18,8 +18,8 @@ Gets information of a bus with `busId` as `id`.
 
 Returns: _`Promise`_ A [[Bus]]. The promise will reject if a bus with such id cannot be found.
 
-###`.getDefaultMapSettings()`
-Get default map settings from the adapter.
+###`.getConfig()`
+Get adapter configurations including default map settings and data provider information.
 
 Returns: [[MapSettingsLiteral]]
 
