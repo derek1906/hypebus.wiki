@@ -3,6 +3,7 @@ A literal representation of `Departure`.
 ##Properties
 | Property        | Type            | Description
 | --------------- | --------------- | ---------------
+| stopId          | [[StopId]]      | Stop that this departure is for
 | attributes      | keyValuePair    | Describes special attributes for the stop
 | bus             | [[BusLiteral]]  | Bus that will be departing
 | expectedMinutes | Number          | Expected remaining time in minutes
