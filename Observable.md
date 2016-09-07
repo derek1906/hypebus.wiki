@@ -23,4 +23,4 @@ Returns: `none`
 ###`.update()`
 Updates the object.
 
-Returns: _`Promise`_ Always reject.
+Returns: _`Promise`_ Always reject. This function should be overrode by subclasses to return a resolvable promise.
