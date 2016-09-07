@@ -16,7 +16,7 @@ Clear list of observers.
 Returns: `none`
 
 ###`.observe(Function fn)`
-Observe the the object. `fn` will be invoked when the object has been updated with the returned value from `.update` passed in the first parameter.
+Observe the object. `fn` will be invoked when the object has been updated with the returned value from `.update` passed in the first parameter.
 
 Returns: `none`
 
