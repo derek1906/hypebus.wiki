@@ -1,4 +1,4 @@
-##Properties
+## Properties
 | Property   | Type   | Description
 | ---------- | ------ | ---------------
 | name       | String | Data provider name
