@@ -1,6 +1,6 @@
 A literal representation of `Departure`.
 
-##Properties
+## Properties
 | Property        | Type            | Description
 | --------------- | --------------- | ---------------
 | stopId          | [[StopId]]      | Stop that this departure is for
@@ -12,5 +12,5 @@ A literal representation of `Departure`.
 | destination     | [[StopId]]      | The destination stop id for the departure.
 | routeId         | String          | The route id for the departure
 
-##Methods
+## Methods
 N/A
