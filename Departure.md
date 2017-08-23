@@ -1,6 +1,6 @@
 Describe a departure event in the future.
 
-##Properties
+## Properties
 | Property        | Type          | Description
 | --------------- | ------------- | ---------------
 | stopId          | [[StopId]]    | Stop that this departure is for
@@ -12,5 +12,5 @@ Describe a departure event in the future.
 | destination     | [[Stop]]      | The destination stop for the departure.
 | routeId         | String        | The route id for the departure
 
-##Methods
+## Methods
 None
