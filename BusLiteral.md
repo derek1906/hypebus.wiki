@@ -1,11 +1,11 @@
 A literal representation for a [[Bus]] object.
 
-##Properties
+## Properties
 | Property    | Type                | Description
 | ----------- | ------------------- | ---------------
 | id          | string              | Bus id
 | headsign    | string              | Bus description. Usually the text on a bus headsign.
 | location    | [[LocationLiteral]] | Last updated location for a bus.
 
-##Methods
+## Methods
 N/A
